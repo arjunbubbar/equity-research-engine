@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.png
+*.csv
+.pytest_cache/

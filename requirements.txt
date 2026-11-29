@@ -1,0 +1,12 @@
+numpy
+pandas
+yfinance
+matplotlib
+seaborn
+scipy
+vaderSentiment
+apify-client
+dash
+plotly
+requests
+pytest
