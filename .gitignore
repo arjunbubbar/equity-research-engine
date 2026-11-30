@@ -2,5 +2,9 @@
 __pycache__/
 *.pyc
 *.png
+!equity_curve.png
+!scorecard.png
+!sector_attribution.png
+!module3_historical_validation.png
 *.csv
 .pytest_cache/

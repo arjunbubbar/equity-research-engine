@@ -1,5 +1,7 @@
 # Systematic Equity Research Engine
 
+![tests](https://github.com/arjunbubbar/equity-research-engine/actions/workflows/tests.yml/badge.svg)
+
 A five-module Python system that turns a discretionary investment process into a written-down, testable signal pipeline: sector-relative factor scoring, a news sentiment feed, a market-stress regime detector, a vectorised backtest with transaction costs, a Plotly Dash dashboard and paper order execution against Saxo's simulation API. Built alongside a live account between February and July 2026, then closed as a finished project.
 
 The accompanying report, "Personal Investment Portfolio and Quantitative Research Project" (July 2026), holds the performance attribution and the stock-by-stock theses.
@@ -31,6 +33,22 @@ The most useful thing in this repository is the record of two look-ahead bias er
 - The win/loss asymmetry (3.24x) is the defensible claim: bootstrapped 95 per cent interval [1.68x, 10.29x], with every resample above 1x.
 - An equal-weighted basket of the same 24 names returned +41.71 per cent over the window against the account's +43.38 per cent, which suggests the result came from name selection and loss discipline rather than sector allocation, and also that most of the return was the theme, not the model.
 - Sharpe ratios over about 63 trading days carry wide uncertainty; `statistics_tests.py` reports the bootstrap interval rather than the point estimate.
+
+## Outputs from a real run (July 2026)
+
+Strategy against the equal-weighted 24-name basket over the live window. The gap between the two lines is the point of `LOOKAHEAD.md`.
+
+![equity curve](equity_curve.png)
+
+Five-factor scorecard with the sentiment column shown as the labelled neutral fallback, which is what the script prints when no Apify token is set.
+
+![scorecard](scorecard.png)
+
+Rolling sector attribution, and the VIX regime classifier against the 2022 and 2026 crisis windows.
+
+![sector attribution](sector_attribution.png)
+
+![regime validation](module3_historical_validation.png)
 
 ## Running it
 
